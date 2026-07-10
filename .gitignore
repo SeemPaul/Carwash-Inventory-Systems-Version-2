@@ -1,0 +1,37 @@
+# Local and system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and helper folders
+.vscode/
+.idea/
+.agents/
+.codex/
+
+# Local generated/comparison folders
+ui_ux_preview/
+document_revision/
+
+# Backup and old working copies
+*backup*
+*_backup.php
+*backup*.php
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Runtime uploads/exports, if added later
+uploads/
+exports/
+
+# Keep the shared schema and sample seed, but avoid accidental database dumps
+*.sql
+!database/
+!database/carwash_inventory_schema.sql
+!database/seed_admin_example.sql
+!database_migrations/
+!database_migrations/*.sql

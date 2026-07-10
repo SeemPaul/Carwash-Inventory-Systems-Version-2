@@ -1,0 +1,137 @@
+/*
+ * Shared typography test layer.
+ *
+ * To disable this test system-wide, comment out the typography.css <link>
+ * in typography.php.
+ *
+ * Font Awesome icon classes are intentionally not assigned a font family here.
+ */
+
+:root {
+    --font-family-ui: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+        "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+    --font-size-body: 16px;
+    --font-size-control: 15px;
+    --font-size-table: 15px;
+    --font-size-small: 16px;
+    --font-size-sidebar: 15px;
+    --font-size-section-label: 12px;
+    --font-size-page-title: 30px;
+    --font-size-card-title: 20px;
+    --line-height-body: 1.5;
+}
+
+html {
+    font-size: var(--font-size-body);
+}
+
+body,
+button,
+input,
+select,
+textarea,
+table {
+    font-family: var(--font-family-ui);
+}
+
+body {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+}
+
+p,
+li,
+.empty-message,
+.alert,
+.toast,
+.system-toast,
+.notification-toast {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+}
+
+button,
+input,
+select,
+textarea,
+.action-btn,
+.btn-sm {
+    font-size: var(--font-size-control);
+}
+
+.input-group input,
+.filter-form input,
+.filter-form select,
+.filter-form textarea {
+    font-size: var(--font-size-control);
+}
+
+label,
+.filter-group label,
+form label {
+    font-size: var(--font-size-control);
+}
+
+table th,
+table td {
+    font-size: var(--font-size-table);
+    line-height: 1.4;
+}
+
+.compact-table th,
+.compact-table td {
+    font-size: var(--font-size-small);
+}
+
+.sidebar a {
+    font-size: var(--font-size-sidebar);
+}
+
+.menu-toggle,
+.menu-section {
+    font-size: var(--font-size-section-label);
+}
+
+.page-title {
+    font-size: var(--font-size-page-title);
+}
+
+.page-card h3,
+.filter-title {
+    font-size: var(--font-size-card-title);
+}
+
+.footer,
+.status-badge,
+.login-note,
+.account-links,
+.login-link,
+.subtitle {
+    font-size: var(--font-size-small);
+}
+
+.login-card h2,
+.register-card h2,
+.reset-card h1 {
+    font-size: 30px;
+}
+
+.login-info p,
+.register-card .subtitle,
+.reset-card .subtitle {
+    font-size: 15px;
+}
+
+@media (max-width: 700px) {
+    :root {
+        --font-size-page-title: 27px;
+        --font-size-table: 14px;
+    }
+
+    .login-card h2,
+    .register-card h2,
+    .reset-card h1 {
+        font-size: 27px;
+    }
+}
